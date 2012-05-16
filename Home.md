@@ -6,6 +6,8 @@ Kint is an ideological successor _(and a superior alternative)_ to Krumo, which 
 
 Kint boasts a lot of new unique features over Krumo and similar tools and also bundles a full-featured backtrace output - the most efficient and comfortable to use out there.
 
+For integration plugins to frameworks and other systems [see here](https://github.com/raveren/kint/wiki/Kint-used-elsewhere).
+
 ----
 
 ## Installation
