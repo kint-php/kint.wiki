@@ -1,8 +1,10 @@
 # Kint - debugging helper for PHP developers
 
-Kint for PHP is a _zero-setup_ replacement for [var_dump()](http://php.net/manual/en/function.var-dump.php), [print_r()](http://php.net/manual/en/function.print-r.php) and [debug_backtrace()](http://php.net/manual/en/function.debug-backtrace.php). Extremely easy to use but powerful and customizable.
+Kint for PHP is a _zero-setup_ tool to output information about variables and stack traces prettily and comfortably. Extremely easy to use but powerful and customizable.
 
-Kint is an ideological successor _(and a superior alternative)_ to Krumo, which you may know as "**Var_dump 2.0**". Krumo, unfortunately, is long abandoned by the developer and I've found many issues with it in personal use.
+Kint is an ideological successor _(and a superior alternative)_ to Krumo, which you may know as "Var_dump 2.0". Krumo, unfortunately, is long abandoned by the developer and I've found many issues with it in personal use.
+
+Kint boasts a lot of new unique features over Krumo and similar tools and also bundles a full-featured backtrace output - the most efficient and comfortable to use out there.
 
 ----
 
