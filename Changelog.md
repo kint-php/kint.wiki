@@ -38,7 +38,7 @@
   * bugfix
 
 
-### v1.0
+### v1.0 (2012-05-17)
   * Refactored most of the code from scratch.
   * Tabular data is now optionally showed in a table layout.
   * Custom data parsers are supported, JSON and SplFileInfo are included in this version, more will follow.
