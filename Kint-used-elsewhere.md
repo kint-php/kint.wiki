@@ -10,10 +10,7 @@ It brings me much joy as a developer to see Kint integrated and used in other sy
 
 ## Wordpress plugin:
 
-**Authors:** 
-
- * [misternifty](http://profiles.wordpress.org/misternifty/)
- * [Chris Wallace](http://profiles.wordpress.org/chriswallace/)
+**Authors:** [misternifty](http://profiles.wordpress.org/misternifty/) and [Chris Wallace](http://profiles.wordpress.org/chriswallace/)
 
 **Project page:** <http://wordpress.org/extend/plugins/kint-debugger/>
 
