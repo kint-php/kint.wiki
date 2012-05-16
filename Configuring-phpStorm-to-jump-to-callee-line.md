@@ -1,15 +1,15 @@
 1. Download and install [phpStorm](http://www.jetbrains.com/phpstorm/) if you haven't
 2. Install the **Remote Call** plugin via the IDE settings->plugins->Browse repositories
 3. Once Kint is installed, copy and rename `config.default.php` to `config.php` - leave it in the same directory.
-4. Now you can change this line: 
+4. Now you can change this line in `config.php`:
 
-$_kintSettings['pathDisplayCallback'] = "kint::_debugPath";
+        $_kintSettings['pathDisplayCallback'] = "kint::_debugPath";
 
-  to (example):
+to (example):
 
-$_kintSettings['pathDisplayCallback'] = "_kintLine";
+        $_kintSettings['pathDisplayCallback'] = "_kintLine";
 
-  and include the following function anywhere, advisably, in the same file
+and include the following function anywhere, advisably, in the same file
 
     function _kintLine( $file, $line = NULL )
     {
@@ -33,4 +33,5 @@ $_kintSettings['pathDisplayCallback'] = "_kintLine";
 			. $shortenedName
 			. "</a></u> line <i>{$line}</i>";
     }
-5. Just click on the link under any dump that displays where it was called from and if your editor is open, you will be taken directly to that place in the file.
+
+Just click on the link under any dump that displays where it was called from and if your editor is open, you will be taken directly to that place in the file.
