@@ -71,14 +71,6 @@ You can _optionally_ copy the included `config.default.php` and rename to `confi
 
 To configure _phpStorm_ to make the place of code where kint was called from clickable, see [here](https://github.com/raveren/kint/wiki/Configuring-phpStorm-to-jump-to-callee-line).
 
-
-## Notes
-
-This tool is used heavily in real life development by the developer and constantly improved, just not committed as often. Issues and feature requests are [very welcome](https://github.com/raveren/kint/issues) and will be fixed/implemented as soon as possible.
-
-Avoid using this tool in non-development servers, I cannot be held responsible for the performance, security and stability issues Kint may cause.
-
-
 ## Version history
 
 For full changelog [see here](https://github.com/raveren/kint/wiki/Changelog).
