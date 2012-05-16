@@ -1,12 +1,26 @@
 # Kint - debugging helper for PHP developers
 
-Kint for PHP is a _zero-setup_ tool to output information about variables and stack traces prettily and comfortably. Extremely easy to use but powerful and customizable.
+Kint for PHP is a _zero-setup_ replacement for [var_dump()](http://php.net/manual/en/function.var-dump.php), [print_r()](http://php.net/manual/en/function.print-r.php) and [debug_backtrace()](http://php.net/manual/en/function.debug-backtrace.php). Extremely easy to use but powerful and customizable.
 
-Kint is an ideological successor _(and a superior alternative)_ to Krumo, which you may know as "Var_dump 2.0". Krumo, unfortunately, is long abandoned by the developer and I've found many issues with it in personal use.
-
-Kint boasts a lot of new unique features over Krumo and similar tools and also bundles a full-featured backtrace output - the most efficient and comfortable to use out there.
+Kint is an ideological successor _(and a superior alternative)_ to Krumo, which you may know as "**Var_dump 2.0**". Krumo, unfortunately, is long abandoned by the developer and I've found many issues with it in personal use.
 
 ----
+
+## Main advantages over [var_dump()](http://php.net/manual/en/function.var-dump.php) and/or [print_r()](http://php.net/manual/en/function.print-r.php)
+  * Much more elegant and readable output - structured, collapsible and escaped.
+  * The **name of the variable** is displayed.
+  * The place (file, line and method) of where the output was called from is displayed.
+  * Accepts any number of parameters in one call and groups them for you to see what was dumped in different iterations. Furthermore, calls from different places in the source are color-coded so you can see loops and repeated calls easily.
+  * Handles recursive variables.
+  * Much more information is displayed about the variable in many cases:
+    - static properties of the dumped objects class;
+    - specific types of data is recognized and displayed in a custom way (eg. JSON strings);
+    - if a resource variable is of an opened file, the file name is displayed and much more...
+  * Complex variables are dumped with a fixed nested depth so that it doesn't hang up your browser for enormous objects. This can be turned off on the fly - read on.
+  * Ability to automatically call `ob_clean()` before outputting, in most cases this means the dump comes at the top of the page, not obstructed by page elements.
+  * Ability to dynamically turn off any output so you can debug live systems without users knowing.
+  * Modifiers to alter the output *(100% unique feature)* - see below.
+  * Much shorter name - `d($var)` (it's an alias for `Kint::dump`). See below for complete usage.
 
 ## Installation
 
