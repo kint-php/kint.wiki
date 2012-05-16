@@ -98,4 +98,6 @@ For full changelog [see here](https://github.com/raveren/kint/wiki/Changelog).
 
 ![](http://img199.yfrog.com/img199/4323/imageda.png)
 
+***
+
 Design by **Mindaugas Stankaitis**
