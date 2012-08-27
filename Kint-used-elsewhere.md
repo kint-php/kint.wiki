@@ -2,6 +2,12 @@
 
 It brings me much joy as a developer to see Kint integrated and used in other systems, please contact me if you do too.
 
+## Symphony 2 bundle:
+
+**Author:** [Carlos Granados](https://github.com/barelon)
+
+**Project page:** <https://github.com/barelon/CgKintBundle>
+
 ## Symphony plugin:
 
 **Author:** [Matthias Noback](http://www.symfony-project.org/plugins/developer/matthias-noback)
