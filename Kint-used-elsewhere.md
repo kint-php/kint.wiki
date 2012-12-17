@@ -9,7 +9,7 @@ It brings me much joy as a developer to see Kint integrated and used in other sy
 
 **Project page:** <https://github.com/virexmachina/codeigniter-kint>
 
-## Symphony 2 bundle
+## Symfony2 bundle
 
 **Author:** [Carlos Granados](https://github.com/barelon)
 
