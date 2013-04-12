@@ -2,4 +2,4 @@
 
 ***
 
-Go to http://raveren.github.io/kint/ for up to date documentation.
+Go to http://raveren.github.io/kint/ for up to date documentation, screenshots and usage examples.
