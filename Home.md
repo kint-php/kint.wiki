@@ -2,4 +2,4 @@
 
 ***
 
-Go to http://raveren.github.io/kint/ for up to date documentation, screenshots and usage examples.
+Go to http://kint-php.github.io/kint/ for up to date documentation, screenshots and usage examples.
